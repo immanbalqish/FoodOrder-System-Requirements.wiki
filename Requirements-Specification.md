@@ -1,10 +1,10 @@
 # Requirements Specification
 
 Functional Requirements (FR)
-- FR01: The system shall allow users to create an account and log in. 
-- FR02: The system shall display a list of restaurants.
+- FR01: The system shall allow users to create an account and log in. > Users must register before placing orders.
+- FR02: The system shall display a list of restaurants. > Users can see a list of restaurants.
 - FR03: The system shall allow users to view menus.
-- FR04: The system shall allow users to add items to cart.
+- FR04: The system shall allow users to add items to cart. > Users can add as many items as they can.
 - FR05: The system shall allow users to place orders.
 - FR06: The system shall allow users to track order status.
 - FR07: The system shall allow admin to manage restaurant listings
@@ -16,7 +16,3 @@ Non-Functional Requirements (NFR)
 - NFR04: The system shall ensure secure payment processing.
 - NFR05: The system interface shall be mobile-friendly.
 
-Description
-- FR01: The system shall allow users to create an account and log in > Users must register before placing orders.
-- FR02: The system shall display a list of restaurants > Users can see a list of restaurants.
-- FR04: The system shall allow users to add items to cart > Users can add as many items as they can.
