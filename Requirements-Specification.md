@@ -12,7 +12,7 @@ Functional Requirements (FR)
 Non-Functional Requirements (NFR)
 - NFR01: The system shall load pages within 3 seconds.
 - NFR02: The system shall be available 24/7.
-- NFR03: The system shall support at least 20o concurrent users.
+- NFR03: The system shall support at least 200 concurrent users.
 - NFR04: The system shall ensure secure payment processing.
 - NFR05: The system interface shall be mobile-friendly.
 
